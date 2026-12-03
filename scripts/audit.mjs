@@ -77,6 +77,16 @@ for (const f of files) {
   if (words < 300 && !legal) warns.push(`${p}: ${words} mots, page mince`);
   if (!legal && p !== '404' && p !== 'demo' && ownN < 200) warns.push(`${p}: ${ownN} mots propres (< 200) — Google risque de l'explorer sans l'indexer`);
   if (broken.length) errs.push(`${p}: liens cassés → ${[...new Set(broken)].join(', ')}`);
+  // décompte : « Six produits : A, B, C… » doit citer autant de produits que le nombre annoncé
+  {
+    const NOMS = ['Kōv', 'MOEpilote', 'Travaux Sans Piège', 'ValoTravaux', 'CourtierTravaux', 'VosMaîtresdŒuvre', 'Conformité Travaux', 'ArtisanDispo', 'Vosartisans'];
+    const NB = { deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10 };
+    for (const m of mainTxt.replace(/\.(com|fr)\b/g, "_$1").matchAll(/\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d+)\s+produits\b[^.:]*:([^.]*)/gi)) {
+      const annonce = NB[m[1].toLowerCase()] ?? parseInt(m[1], 10);
+      const cites = NOMS.filter(n => m[2].includes(n)).length;
+      if (cites && cites !== annonce) errs.push(`${p}: « ${m[1]} produits » annoncés mais ${cites} cités`);
+    }
+  }
   if (dead.length) errs.push(`${p}: lien(s) qui ne mène(nt) nulle part → ${[...new Set(dead)].join(', ')}`);
   if (fauxTitres.length && !legal) errs.push(`${p}: ${fauxTitres.length} titre(s) de bloc en gras au lieu d'un h2/h3 → « ${fauxTitres[0]} »…`);
   if (kw && !legal && !SANS_REQUETE_SOUS_TITRES.has(p) && kw.subs.length < 2) errs.push(`${p}: ${kw.subs.length} sous-titre (h2/h3) sur la requête « ${kw.q} » ou ses variantes (il en faut 2)`);

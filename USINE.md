@@ -23,6 +23,7 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 6. Au moins deux sous-titres (h2/h3) par page reprennent la requête visée ou une de ses variantes (`seo.json`) : un sous-titre dit ce que les gens tapent, pas seulement une accroche. Bloquant.
 7. Un titre de bloc est un h2 ou un h3, jamais un texte en gras suivi d'un paragraphe : Google ne lit pas le gras comme un sujet de la page. Bloquant.
 8. Aucun lien sans destination (`href="#"`, vide, `javascript:`) : un réseau social sans adresse ne s'affiche pas. Bloquant.
+8 bis. Un nombre annoncé (« Six produits : … ») correspond au nombre de produits cités juste après. Le contrôle s'appuie sur la liste des noms de produits dans `scripts/audit.mjs`, à compléter à chaque nouveau produit. Bloquant.
 9. On n'affirme pas au présent ce qu'un produit en développement fera au lancement (conformité, certification) : « sera », avec la date. Relecture humaine, non automatisé.
 
 10. Tout contenu qui affirme une règle (droit, fiscalité, norme, prix public) cite sa source officielle : champ `sources` de la page (liste `[libellé, adresse]`), affiché dans un bloc « Sources officielles » et repris dans les données structurées (`citation`). Sites publics uniquement (Service-Public, Légifrance, DGCCRF, impots.gouv.fr, Assemblée nationale…), chaque adresse ouverte et lue avant d'être citée. Sans source, une IA n'a aucune raison de reprendre un site récent.
