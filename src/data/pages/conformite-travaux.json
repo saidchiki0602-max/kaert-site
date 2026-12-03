@@ -19,7 +19,7 @@
       },
       {
         "q": "Conformité Travaux est-il déjà disponible ?",
-        "a": "Le test gratuit est ouvert sur conformitetravaux.com : cinq questions, et la liste des pièces attendues et manquantes, sans compte. L'application complète ouvrira ensuite pour les vendeurs, les agences immobilières et les études notariales."
+        "a": "Le test gratuit est ouvert sur conformitetravaux.com : cinq questions, et la liste des pièces attendues et manquantes, sans compte. L'application complète n'est pas encore ouverte ; elle coûtera 149 € pour un vendeur (349 € avec plusieurs chantiers ou une régularisation), 79 € HT par mois pour une agence et 149 € HT par mois pour une étude notariale."
       },
       {
         "q": "Combien de temps faut-il conserver les pièces d'un chantier ?",
@@ -53,12 +53,13 @@
       }
     ],
     "price": {
-      "big": "Test gratuit",
-      "p": "Le test est ouvert et gratuit sur conformitetravaux.com : cinq questions, et la liste des pièces qui manqueront. L'application complète ouvrira ensuite.",
+      "big": "Dès 149 €",
+      "p": "Le test reste gratuit. L'application complète n'est pas encore ouverte : inscription sur conformitetravaux.com pour être prévenu à l'ouverture.",
       "items": [
-        "Test gratuit, sans compte, en deux minutes",
-        "Puis le dossier du bien complet, issu des chantiers Kōv et MOEpilote",
-        "Tarifs vendeur, agence et étude détaillés sur conformitetravaux.com"
+        "Vendeur : 149 € une fois pour le bien, 349 € avec plusieurs chantiers ou une régularisation",
+        "Agence immobilière : 79 € HT par mois, ou 19 € par bien",
+        "Étude notariale : 149 € HT par mois, ou 29 € par dossier",
+        "Test gratuit, sans compte, en deux minutes"
       ]
     },
     "cta": {
@@ -92,7 +93,7 @@
     "name": "Conformité Travaux",
     "url": "/conformite-travaux/",
     "audience": "Vendeurs, agences immobilières et notaires",
-    "status": "Test gratuit ouvert, application à venir",
+    "status": "Test gratuit ouvert, application payante en préparation",
     "description": "Outil pour notaires et vendeurs : liste des pièces travaux exigées pour un acte (permis, DAACT, dommages-ouvrage, décennales, RE2020), pièces manquantes, risques et régularisation."
   }
 }
