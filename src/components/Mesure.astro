@@ -1,0 +1,39 @@
+---
+// Mesure d'audience maison, sans cookie et sans bannière : aucune donnée personnelle,
+// aucun identifiant, aucune adresse IP stockée. Une ligne par page vue ou clic utile
+// dans la table Supabase « evenements_sites ». Inactive tant que PUBLIC_SUPABASE_ANON est vide.
+interface Props { site: string }
+const { site } = Astro.props;
+const K = import.meta.env.PUBLIC_SUPABASE_ANON ?? '';
+const BASE = (import.meta.env.PUBLIC_SUPABASE_URL || 'https://ibwtnvvudnmkiwtavwpe.supabase.co').replace(/\/$/, '');
+const EP = BASE + '/rest/v1/evenements_sites';
+---
+{K && <script is:inline define:vars={{ K, EP, S: site }}>
+(function () {
+  var ua = navigator.userAgent || '';
+  if (navigator.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(ua)) return;
+  if (/^(localhost|127\.|\[::1\])/.test(location.hostname)) return;
+  var app = /Mobi|Android|iPhone|iPad/i.test(ua) ? 'mobile' : 'ordinateur';
+  var org = null;
+  try { if (document.referrer) { var h = new URL(document.referrer).hostname; if (h && h !== location.hostname) org = h.slice(0, 120); } } catch (e) {}
+  function send(type, cible) {
+    try {
+      fetch(EP, { method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json', apikey: K, Authorization: 'Bearer ' + K, Prefer: 'return=minimal' },
+        body: JSON.stringify({ site: S, type: type, page: location.pathname.slice(0, 300), cible: cible ? String(cible).slice(0, 300) : null, origine: org, appareil: app })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  window.mesure = send;
+  send('vue');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-mesure],a[href]');
+    if (!a) return;
+    var m = a.getAttribute('data-mesure'); if (m) return send('clic', m);
+    var href = a.getAttribute('href') || '';
+    if (/^mailto:/i.test(href)) return send('clic', 'email');
+    if (/^tel:/i.test(href)) return send('clic', 'telephone');
+    if (/^https?:/i.test(href) && a.hostname !== location.hostname) return send('clic', 'sortie:' + a.hostname);
+  }, true);
+})();
+</script>}

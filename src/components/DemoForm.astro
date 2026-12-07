@@ -1,6 +1,6 @@
 ---
 // Formulaire de démo partagé (accueil + /demo/). Envoi vers Supabase via PUBLIC_FORM_ENDPOINT ; sinon e-mail pré-rempli.
-const ENDPOINT = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
+const ENDPOINT = import.meta.env.PUBLIC_FORM_ENDPOINT || (import.meta.env.PUBLIC_SUPABASE_ANON ? (import.meta.env.PUBLIC_SUPABASE_URL || 'https://ibwtnvvudnmkiwtavwpe.supabase.co') + '/rest/v1/contacts_sites' : '');
 const ANON = import.meta.env.PUBLIC_SUPABASE_ANON ?? '';
 interface Props { label?: string; defaultRole?: string }
 const { label = 'Demander une démo', defaultRole } = Astro.props;
@@ -42,6 +42,7 @@ const roles = ['Artisan / entreprise', "Maître d'œuvre", 'Agent immobilier', '
         const r = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': anon, 'Authorization': 'Bearer ' + anon, 'Prefer': 'return=minimal' }, body: JSON.stringify(payload) });
         if (!r.ok) throw new Error(String(r.status));
         ok.hidden = false; form.reset();
+        (window as any).mesure?.('formulaire', String(payload.role || 'demo'));
       } catch {
         err.textContent = 'Envoi impossible pour le moment. Écrivez-nous à contact@kaertgroupe.com.'; err.hidden = false; btn.disabled = false;
       }
