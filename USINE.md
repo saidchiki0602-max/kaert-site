@@ -30,6 +30,8 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 11. Chaque guide porte deux dates : `published` (première publication) et `updated` (dernière vérification), reprises dans `datePublished` et `dateModified`.
 12. Les guides liés en bas de page sont des voisins thématiques déclarés dans les données (`voisins`), pas les trois mêmes partout : chaque nouveau guide doit recevoir des liens.
 
+13. Le site reste lisible quand le téléphone force le mode sombre (Samsung Internet, Chrome) : balise `<meta name="color-scheme" content="light dark">` dans le `<head>`, pas de texte en contour seul sur mobile (lettres pleines), icônes en `currentColor`. Contrôle : capture du site avec le mode sombre forcé avant chaque mise en ligne.
+
 ## Référencement IA (GEO) : liste de mise en ligne, à refaire pour chaque nouveau site
 Établie le 26 novembre 2026 sur travauxsanspiege.fr. Les quatre premiers points sont dans le gabarit ; les suivants se font une fois par site.
 1. `robots.txt` autorise nommément GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended et Bingbot. Contrôle : demander une page avec chacun de ces noms de robot, obtenir un code 200 et la page complète.
