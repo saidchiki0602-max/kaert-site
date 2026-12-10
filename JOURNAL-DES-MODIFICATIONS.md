@@ -6,6 +6,10 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 ## Décembre 2026
 
+**10 déc.**
+
+- Site — Mesure sans cookie : profondeur de lecture, sections atteintes, clics sur liens internes
+
 **9 déc.**
 
 - Site — Site lisible quand le téléphone force le mode sombre (titre, menu) ; règle ajoutée au modèle Webenvue 2.0
