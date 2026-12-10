@@ -1,0 +1,110 @@
+# Journal des modifications — Kaërt Groupe
+
+Site : kaertgroupe.com · Marque : logos, bannières, réseaux
+
+Chaque changement mis en ligne, du plus récent au plus ancien, en français simple. À partir du 10 décembre 2026, chaque entrée dit aussi pourquoi le changement a été fait quand ce n'est pas évident.
+
+## Décembre 2026
+
+**9 déc.**
+
+- Site — Site lisible quand le téléphone force le mode sombre (titre, menu) ; règle ajoutée au modèle Webenvue 2.0
+
+**7 déc.**
+
+- Site — Mesure de fréquentation sans cookie ; les formulaires du site arrivent dans la base de données
+
+**3 déc.**
+
+- Site — À propos : décompte des produits corrigé ; contrôle bloquant sur les nombres annoncés
+- Site — Conformité Travaux : prix réels affichés et état de l'appli à jour
+
+## Novembre 2026
+
+**26 nov.**
+
+- Site — Règles de fabrication des sites : sources officielles et liste de contrôle pour le référencement par les IA
+
+**25 nov.**
+
+- Site — Icône du site (onglet du navigateur et résultats Google)
+
+**24 nov.**
+
+- Site — Travaux Sans Piège : liens directs vers l'outil, le modèle de PV et les guides
+
+**23 nov.**
+
+- Site — Accueil réorganisé : ce qui est ouvert d'abord, particuliers et vendeurs ajoutés
+- Site — Accueil : nom complet Kaërt Groupe dans le titre, variantes sans accent dans les données Google
+- Site — Vosartisans.com : carte sur l'accueil, lien en pied de page et dans fichier pour les IA
+- Site — Outil « Mon devis est-il correct ? » : ouvert, lien vers travauxsanspiege.fr
+- Site — Conformité Travaux : site ouvert, liens vers conformitetravaux.com
+
+**20 nov.**
+
+- Site — Bannière LinkedIn page : pan noir sans date de sortie
+- Site — Bannière LinkedIn page : version avec pan noir
+- Site — Pied de page : bloc « Nous suivre » avec LinkedIn et Facebook en boutons
+- Site — Pied de page : liens LinkedIn et Facebook de Kaërt Groupe
+
+**19 nov.**
+
+- Site — Guides : premier guide en ligne — vérifier une attestation décennale
+- Site — Travaux Sans Piège : logo au bon nom, statut « Site ouvert », lien vers travauxsanspiege.fr
+- Site — Image de partage : nouvelle adresse pour que LinkedIn la relise
+- Site — Image qui s'affiche quand on partage le site sur LinkedIn et les réseaux
+- Site — Outils et guides : « bientôt » à la place du 19 novembre
+- Site — Sous-titres calés sur les recherches Google, titres réorganisés, lien cassé retiré
+- Marque — Marque : couverture Facebook v2 (texte hors de la zone masquée sur téléphone)
+- Marque — Marque : bannière LinkedIn et couverture Facebook en version claire
+- Marque — Marque : bannière de profil LinkedIn v4 (texte agrandi)
+- Marque — Marque : bannière de profil LinkedIn v3 (sans le devis, logo K à droite)
+- Marque — Marque : bannière de profil LinkedIn v2 (fond clair, aperçu de devis)
+- Marque — Marque : bannière de profil LinkedIn aux couleurs du site
+- Marque — Marque : bannière LinkedIn v2 (texte décalé, plus masqué par le logo sur mobile)
+- Marque — Marque : logo carré et bannière LinkedIn téléchargeables
+
+**16 nov.**
+
+- Site — Mentions légales : SIREN, SASU, capital social et TVA
+
+**12 nov.**
+
+- Site — Travaux Sans Piege se dit application, pas logiciel
+- Site — Les 14 pages de contenu passent a 5/5 sur leur requete cible
+- Site — Contrôle automatique : toutes les pages vérifiées, sauf celles exclues de Google
+- Site — Informations sur l'entreprise enrichies pour Google ; pages produit assez fournies pour être indexées
+- Site — Corrige le nom du fondateur : Saïd Chiki
+
+**10 nov.**
+
+- Site — Contrôle automatique : alerte si une page a moins de 200 mots
+- Site — Contrôle automatique : vérifie l'extrait affiché par Google
+- Site — MonChantier devient Travaux Sans Piège sur tout le site
+- Site — Adresse postale retirée du site : seule la mention Bretagne reste (sauf mentions légales)
+
+**6 nov.**
+
+- Site — ArtisanDispo : 8e produit (page, carte, menu, fichier pour les IA, plan du site)
+- Site — Les robots des IA sont autorisés à lire le site ; la page d'audit est exclue
+- Site — Balise de vérification Google Search Console
+
+**5 nov.**
+
+- Site — Bing est prévenu automatiquement à chaque mise à jour du site
+- Site — Étude des mots-clés : titres et descriptions calés sur ce que les gens cherchent
+- Site — Le chantier : six étapes en ligne verticale sur mobile
+- Site — Domaine : kaertgroupe.com
+- Site — Domaine kaertgroupe.fr mis partout (remplacé le même jour par kaertgroupe.com)
+- Site — Mise en ligne automatique : le contrôle du référencement passe avant chaque publication
+- Site — Descriptions Google raccourcies à 155 caractères
+- Site — Textes rangés à part du code pour être modifiés facilement, contrôle automatique du référencement, balises corrigées
+- Site — VosMaîtresdŒuvre : fiche gratuite, abonnement 39 €, inclus dans MOEpilote
+- Site — Deux pages séparées : /courtiertravaux/ et /vosmaitresdoeuvre/ ; plan du site complet
+- Site — CourtierTravaux : vrai courtage en travaux ; page Projets en deux volets
+- Site — Site simplifié : plus de 'pilotes', accueil orienté résultats par métier, 4 règles en une ligne
+- Site — Accueil : nouvelle accroche ; À propos complète
+- Site — Questions fréquentes sur toutes les pages (lisibles par Google), fiche de chaque produit pour Google, MonChantier recentré sur le particulier, menu sur téléphone
+- Site — Site Kaërt : 13 pages, nav/footer partagés, formulaire commun, menu mobile, mode aperçu
+- Site — Site Kaërt — version noir et blanc, Astro statique, prêt pour GitHub Pages
