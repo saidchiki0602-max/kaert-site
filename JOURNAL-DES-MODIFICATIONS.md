@@ -6,6 +6,11 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 ## Décembre 2026
 
+**14 déc.**
+
+- Site — Claré ajouté discrètement : une ligne « Hors bâtiment » dans « À propos », un lien dans le pied de page, Claré ajouté aux marques dans le code lu par Google. Pourquoi : relier Claré à sa société mère pour Google et les IA, sans brouiller le positionnement bâtiment
+- Réseaux — Pages vitrines LinkedIn Travaux Sans Piège et Conformité Travaux créées sous Kaërt Groupe
+
 **10 déc.**
 
 - Site — Mesure sans cookie : profondeur de lecture, sections atteintes, clics sur liens internes
