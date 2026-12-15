@@ -8,6 +8,7 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 **15 déc.**
 
+- Site — Design : haut de la page d'accueil resserré (titre un peu moins grand, moins de vide) pour que le texte et les deux boutons soient visibles sans descendre sur ordinateur. Les boutons étaient hors écran.
 - Site — Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Demander une démo »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Barre masquée sur la page démo elle-même.
 - Site — Réseaux sociaux mis en avant : bandeau « Suivez … » en haut du pied de page, sur toutes les pages, avec boutons LinkedIn et Facebook. Remplace les petits liens « Nous suivre » de la colonne Contact.
 
