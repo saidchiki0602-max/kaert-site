@@ -8,6 +8,7 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 **15 déc.**
 
+- Site — Page Ōvro : le bouton principal mène maintenant à ovro.fr, le site complet du produit (le formulaire de démo reste en bas de page). Pourquoi : envoyer les visiteurs et Google vers le nouveau site
 - Site — MOEpilote renommé Ōvro partout (menu, pied de page, page produit, accueil, guides, données lues par Google et les IA). La page passe de /moepilote/ à /ovro/ et l'ancienne adresse renvoie vers la nouvelle. Pourquoi : un autre logiciel de maîtrise d'œuvre s'appelle déjà MOE.Pilote ; le site du produit est sur ovro.fr
 - Site — 4 descriptions ramenées sous 155 caractères (VosMaîtresdŒuvre, ArtisanDispo, Guides, À propos) et description des mentions légales complétée. Pourquoi : Google coupe au-delà
 - Site — Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne
