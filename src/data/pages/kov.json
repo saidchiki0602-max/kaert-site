@@ -11,7 +11,7 @@
       },
       {
         "q": "Combien coûte Kōv ?",
-        "a": "59 € HT par mois en base, options à la carte, prix bloqué à vie pour les 500 premiers artisans inscrits sur la liste d'attente. Lancement en 2027."
+        "a": "Le tarif sera annoncé à l'ouverture : un seul abonnement, avec des options à la carte. Inscrivez-vous sur la liste d'attente pour être prévenu."
       },
       {
         "q": "Comment Kōv fait-il un devis en 30 secondes ?",
@@ -19,7 +19,7 @@
       },
       {
         "q": "Kōv sera-t-il conforme à la facturation électronique obligatoire ?",
-        "a": "Kōv est en développement et sera conforme dès son lancement en 2027 : il est conçu pour l'obligation de réception (2026) et d'émission (2027 pour les TPE) de factures électroniques, via une plateforme agréée."
+        "a": "Kōv est en développement et sera conforme dès son ouverture : il est conçu pour l'obligation de réception (2026) et d'émission (2027 pour les TPE) de factures électroniques, via une plateforme agréée."
       },
       {
         "q": "Mes clients doivent-ils installer quelque chose ?",
@@ -74,9 +74,9 @@
       "text": "Il reçoit un devis clair le jour même, suit son chantier dans son espace client (photos, étapes, factures), et paie à l'étape. Un client qui sait où il en est ne vous appelle pas le soir, et ne conteste pas la facture à la fin."
     },
     "price": {
-      "big": "59 €",
-      "small": "HT / mois",
-      "p": "Lancement 2027. Prix bloqué à vie pour les 500 premiers artisans.",
+      "big": "Tarif",
+      "small": "annoncé à l'ouverture",
+      "p": "Kōv ouvre prochainement. Un seul abonnement, des options à la carte : le tarif sera annoncé à l'ouverture.",
       "items": [
         "Devis, commandes, factures, relances",
         "Espace client inclus : suivi, photos, paiements à l’étape",
@@ -85,17 +85,16 @@
       ]
     },
     "cta": {
-      "label": "Rejoindre la liste d'attente",
-      "href": "/kov/#liste",
-      "note": "Nom, métier, département, téléphone. Rien d’autre."
+      "label": "Aller sur kovapp.fr",
+      "href": "https://kovapp.fr/",
+      "note": "Le site complet de Kōv : fonctions, guides, liste d'attente."
     }
   },
   "app": {
     "name": "Kōv",
     "url": "/kov/",
     "audience": "Artisans et entreprises du bâtiment",
-    "price": "59",
-    "status": "En développement, lancement 2027",
+    "status": "En développement, ouverture prochaine",
     "description": "Application pour artisans du bâtiment : devis dicté en 30 secondes, commandes et factures fournisseurs vérifiées, facturation et relances d'impayés, espace client inclus."
   }
 }

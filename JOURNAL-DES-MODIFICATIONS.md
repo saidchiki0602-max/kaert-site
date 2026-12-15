@@ -8,6 +8,7 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 **15 déc.**
 
+- Site — Page Kōv : le prix (59 €) et la promesse « bloqué à vie pour les 500 premiers » sont retirés, ainsi que la date de lancement ; à la place, « tarif annoncé à l'ouverture ». Le bouton principal mène à kovapp.fr (le formulaire de liste d'attente reste en bas de page). Même retrait sur À propos et dans le fichier lu par les IA. Pourquoi : décision du 8 décembre, aucune promesse de prix ni de date pour Kōv, et kovapp.fr n'avait aucun lien depuis le site du groupe.
 - Site — Pages Kōv et Ōvro : nouveau titre Google (« Kōv, par Kaërt Groupe — présentation », pareil pour Ōvro), comme pour Travaux Sans Piège et Conformité Travaux. Pourquoi : ces pages visaient les mêmes recherches que kovapp.fr et ovro.fr, les sites se faisaient concurrence entre eux.
 - Site — Page Ōvro : le bouton principal mène maintenant à ovro.fr, le site complet du produit (le formulaire de démo reste en bas de page). Pourquoi : envoyer les visiteurs et Google vers le nouveau site
 - Site — MOEpilote renommé Ōvro partout (menu, pied de page, page produit, accueil, guides, données lues par Google et les IA). La page passe de /moepilote/ à /ovro/ et l'ancienne adresse renvoie vers la nouvelle. Pourquoi : un autre logiciel de maîtrise d'œuvre s'appelle déjà MOE.Pilote ; le site du produit est sur ovro.fr
