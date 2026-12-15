@@ -8,6 +8,7 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 **15 déc.**
 
+- Site — Ōvro : la promesse « prix bloqué à vie pour les 200 premiers cabinets » est retirée (page Ōvro, sa FAQ, À propos). Le prix de 79 € reste affiché. Pourquoi : plus aucune promesse « à vie », comme pour Kōv.
 - Site — Page Kōv : le prix (59 €) et la promesse « bloqué à vie pour les 500 premiers » sont retirés, ainsi que la date de lancement ; à la place, « tarif annoncé à l'ouverture ». Le bouton principal mène à kovapp.fr (le formulaire de liste d'attente reste en bas de page). Même retrait sur À propos et dans le fichier lu par les IA. Pourquoi : décision du 8 décembre, aucune promesse de prix ni de date pour Kōv, et kovapp.fr n'avait aucun lien depuis le site du groupe.
 - Site — Pages Kōv et Ōvro : nouveau titre Google (« Kōv, par Kaërt Groupe — présentation », pareil pour Ōvro), comme pour Travaux Sans Piège et Conformité Travaux. Pourquoi : ces pages visaient les mêmes recherches que kovapp.fr et ovro.fr, les sites se faisaient concurrence entre eux.
 - Site — Page Ōvro : le bouton principal mène maintenant à ovro.fr, le site complet du produit (le formulaire de démo reste en bas de page). Pourquoi : envoyer les visiteurs et Google vers le nouveau site

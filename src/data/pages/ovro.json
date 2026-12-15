@@ -23,7 +23,7 @@
       },
       {
         "q": "Combien coûte Ōvro ?",
-        "a": "79 € HT par mois et par maître d'œuvre, portail client illimité inclus, options à la carte. Prix bloqué à vie pour les 200 premiers cabinets."
+        "a": "79 € HT par mois et par maître d'œuvre, portail client illimité inclus, options à la carte."
       },
       {
         "q": "Mes clients et mes entreprises doivent-ils créer un compte ?",
@@ -80,7 +80,7 @@
     "price": {
       "big": "79 €",
       "small": "HT / mois / maître d’œuvre",
-      "p": "Ouverture progressive, cabinet par cabinet. Prix bloqué à vie pour les 200 premiers.",
+      "p": "Ouverture progressive, cabinet par cabinet.",
       "items": [
         "CR dicté, diffusion, relances, accusés de lecture",
         "Contrôle des assurances et des situations",
