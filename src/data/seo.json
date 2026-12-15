@@ -15,8 +15,9 @@
     "pourquoi": "Le titre porte la marque et la promesse (« logiciels pour les métiers du chantier ») plutôt qu'un mot-clé concurrentiel : l'accueil doit sortir sur « Kaërt » et sur les requêtes de marque des produits, les pages produit font le reste."
   },
   "kov": {
-    "requete": "logiciel devis artisan",
+    "requete": "Kōv",
     "variantes": [
+      "logiciel devis artisan",
       "application devis bâtiment",
       "devis artisan en ligne",
       "logiciel facturation artisan",
@@ -24,11 +25,12 @@
       "faire un devis rapidement artisan"
     ],
     "intention": "Un artisan qui perd ses soirées sur les devis et cherche un outil. Intention commerciale forte, concurrence forte (Obat, Tolteck, Batappli).",
-    "pourquoi": "On ne gagne pas « logiciel devis artisan » de front contre des acteurs installés ; on prend la longue traîne par la différence : « devis dicté », « devis en 30 secondes », « facture fournisseur vérifiée ». Le titre garde « devis dicté, commandes, factures » pour couvrir les trois besoins ; la FAQ reprend les questions exactes (« Combien coûte », « facturation électronique », « 30 secondes »)."
+    "pourquoi": "On ne gagne pas « logiciel devis artisan » de front contre des acteurs installés ; on prend la longue traîne par la différence : « devis dicté », « devis en 30 secondes », « facture fournisseur vérifiée ». Le titre garde « devis dicté, commandes, factures » pour couvrir les trois besoins ; la FAQ reprend les questions exactes (« Combien coûte », « facturation électronique », « 30 secondes »). Corrigé le 15 déc. 2026 : la recherche produit est portée par le site du produit (kovapp.fr) ; cette page vise le nom de marque et renvoie vers lui, pour que les deux sites ne se gênent plus."
   },
   "ovro": {
-    "requete": "logiciel maître d'œuvre",
+    "requete": "Ōvro",
     "variantes": [
+      "logiciel maître d'œuvre",
       "compte rendu de chantier",
       "modèle compte rendu de chantier",
       "logiciel suivi de chantier maîtrise d'œuvre",
@@ -36,7 +38,7 @@
       "réunion de mise au point MAP chantier"
     ],
     "intention": "Un MOE qui cherche un outil, ou qui cherche d'abord une réponse pratique (modèle de CR, vérification décennale) — c'est par ces questions qu'on l'attrape.",
-    "pourquoi": "« Logiciel maître d'œuvre » est peu concurrentiel comparé au marché artisan : le titre le prend de front. Les requêtes « compte rendu de chantier » et « attestation décennale » sont plus cherchées que le logiciel lui-même : elles sont portées par les blocs, la FAQ, et surtout les guides 1, 2 et 3 qui renvoient ici."
+    "pourquoi": "« Logiciel maître d'œuvre » est peu concurrentiel comparé au marché artisan : le titre le prend de front. Les requêtes « compte rendu de chantier » et « attestation décennale » sont plus cherchées que le logiciel lui-même : elles sont portées par les blocs, la FAQ, et surtout les guides 1, 2 et 3 qui renvoient ici. Corrigé le 15 déc. 2026 : la recherche produit est portée par le site du produit (ovro.fr) ; cette page vise le nom de marque et renvoie vers lui, pour que les deux sites ne se gênent plus."
   },
   "travaux-sans-piege": {
     "requete": "Travaux Sans Piège",
