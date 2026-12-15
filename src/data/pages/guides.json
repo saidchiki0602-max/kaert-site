@@ -1,6 +1,6 @@
 {
   "title": "Guides du chantier pour maîtres d'œuvre et artisans — Kaërt",
-  "description": "Guides de chantier pour maîtres d'œuvre et artisans : mise au point, décennale, comptes rendus, devis, honoraires, passoires. Écrits par des gens de métier.",
+  "description": "Guides de chantier pour maîtres d'œuvre et artisans : mise au point, décennale, comptes rendus, devis, honoraires. Écrits par des gens de métier.",
   "path": "/guides/",
   "faq": {
     "title": "Questions fréquentes",
@@ -35,8 +35,8 @@
     {
       "t": "La MAP : les 29 points à verrouiller avec votre client avant d'ouvrir le chantier",
       "who": "Maîtres d'œuvre",
-      "href": "/moepilote/",
-      "lab": "MOEpilote",
+      "href": "/ovro/",
+      "lab": "Ōvro",
       "r": "Qui décide quoi, qui paie quoi, ce qu'on fait si le client change d'avis en cours de route : la réunion de mise au point se prépare, elle ne s'improvise pas."
     },
     {
@@ -85,8 +85,8 @@
     {
       "t": "Le client qui apprend le retard par le maçon : pourquoi la relation client est le vrai métier du MOE",
       "who": "Maîtres d'œuvre",
-      "href": "/moepilote/",
-      "lab": "MOEpilote (espace client)",
+      "href": "/ovro/",
+      "lab": "Ōvro (espace client)",
       "r": "Le retard n'est pas le problème ; l'apprendre par quelqu'un d'autre en est un. Tenir le client informé sans y passer ses soirées."
     }
   ],

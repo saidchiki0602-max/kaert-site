@@ -6,4 +6,6 @@ export default defineConfig({
   output: 'static',
   build: { inlineStylesheets: 'always', format: preview ? 'file' : 'directory' },
   compressHTML: true,
+  // Ancienne adresse du produit renommé Ōvro (15 déc. 2026) : on renvoie les visiteurs et Google vers la nouvelle.
+  redirects: preview ? {} : { '/moepilote': '/ovro/' },
 });

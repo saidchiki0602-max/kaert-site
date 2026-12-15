@@ -11,7 +11,7 @@ minutes: 8
 published: "2026-11-19"
 updated: "2026-11-19"
 cta:
-  title: "MOEpilote fait ce contrôle lot par lot"
+  title: "Ōvro fait ce contrôle lot par lot"
   text: "Il lit l'attestation, croise les activités couvertes avec le lot du marché, et relance avant expiration. Voyez-le en démo, sur un de vos chantiers."
   label: "Demander une démo"
   href: "/demo/"
@@ -125,4 +125,4 @@ Demander l'attestation et la contrôler n'est donc pas un geste de défiance. C'
 
 Une attestation vaut pour une période, en général une année civile. Sur un chantier qui passe le 1er janvier, redemandez-la. Et conservez l'ensemble — attestation, échange avec l'assureur, date du contrôle — avec le dossier de l'ouvrage : c'est au moment du sinistre, parfois huit ans plus tard, qu'on vous le demandera.
 
-[MOEpilote](/moepilote/) fait cette lecture et ce croisement lot par lot pour les maîtres d'œuvre, et un [outil gratuit de vérification](/outils/#decennale) est en préparation. D'ici là, les six points ci-dessus tiennent sur une page : imprimez-les et glissez-les dans le dossier de consultation.
+[Ōvro](/ovro/) fait cette lecture et ce croisement lot par lot pour les maîtres d'œuvre, et un [outil gratuit de vérification](/outils/#decennale) est en préparation. D'ici là, les six points ci-dessus tiennent sur une page : imprimez-les et glissez-les dans le dossier de consultation.

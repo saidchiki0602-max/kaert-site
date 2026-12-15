@@ -7,7 +7,7 @@
     "items": [
       {
         "q": "À qui s'adresse cette application de suivi de travaux pour particulier ?",
-        "a": "Au particulier qui fait ses travaux sans maître d'œuvre et coordonne lui-même plusieurs artisans : rénovation d'une maison, salle de bain et cuisine, extension légère. Si vous avez un maître d'œuvre MOEpilote ou un artisan Kōv, vous avez déjà votre espace client dans leur application. Autrement dit : suivre ses travaux soi-même et gérer son chantier sans maître d'œuvre, sans y laisser toutes ses soirées."
+        "a": "Au particulier qui fait ses travaux sans maître d'œuvre et coordonne lui-même plusieurs artisans : rénovation d'une maison, salle de bain et cuisine, extension légère. Si vous avez un maître d'œuvre Ōvro ou un artisan Kōv, vous avez déjà votre espace client dans leur application. Autrement dit : suivre ses travaux soi-même et gérer son chantier sans maître d'œuvre, sans y laisser toutes ses soirées."
       },
       {
         "q": "Comment Travaux Sans Piège vérifie-t-il un artisan ?",
@@ -70,7 +70,7 @@
       ]
     },
     "client": {
-      "label": "Et si vous avez un artisan Kōv ou un maître d’œuvre MOEpilote ?",
+      "label": "Et si vous avez un artisan Kōv ou un maître d’œuvre Ōvro ?",
       "text": "Vous n'avez pas besoin de Travaux Sans Piège : leur appli vous ouvre déjà votre espace client, avec le même suivi, les mêmes photos et les mêmes paiements à l'étape. Travaux Sans Piège est pour ceux qui n'ont ni l'un ni l'autre et font le chantier eux-mêmes."
     },
     "price": {

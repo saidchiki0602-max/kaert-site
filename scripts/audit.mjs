@@ -69,7 +69,7 @@ for (const f of files) {
   } else if (!legal) warns.push(`${p}: pas d'entrée dans seo.json (requête visée non définie)`);
   pages.push({ page: p, title, desc, h1s, h2s, h3s, dead, fauxTitres, canonical, lds, words, faqN, broken, imgsNoAlt, kw, legal, snippet, uiNoise, hasAddr, ownN });
   if (!title) errs.push(`${p}: pas de <title>`); else if (title.length > 65) warns.push(`${p}: title ${title.length} caractères (> 60)`);
-  if (!desc) errs.push(`${p}: pas de description`); else if (desc.length > 160) warns.push(`${p}: description ${desc.length} caractères (> 155)`);
+  if (!desc) errs.push(`${p}: pas de description`); else if (desc.length > 155) errs.push(`${p}: description ${desc.length} caractères (> 155)`);
   if (h1s.length !== 1 && p !== 'demo') (legal ? warns : errs).push(`${p}: ${h1s.length} <h1> (il en faut un)`);
   if (!canonical) errs.push(`${p}: pas de canonical`);
   if (lds.includes('INVALID')) errs.push(`${p}: JSON-LD invalide`);
@@ -79,7 +79,7 @@ for (const f of files) {
   if (broken.length) errs.push(`${p}: liens cassés → ${[...new Set(broken)].join(', ')}`);
   // décompte : « Six produits : A, B, C… » doit citer autant de produits que le nombre annoncé
   {
-    const NOMS = ['Kōv', 'MOEpilote', 'Travaux Sans Piège', 'ValoTravaux', 'CourtierTravaux', 'VosMaîtresdŒuvre', 'Conformité Travaux', 'ArtisanDispo', 'Vosartisans'];
+    const NOMS = ['Kōv', 'Ōvro', 'Travaux Sans Piège', 'ValoTravaux', 'CourtierTravaux', 'VosMaîtresdŒuvre', 'Conformité Travaux', 'ArtisanDispo', 'Vosartisans'];
     const NB = { deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10 };
     for (const m of mainTxt.replace(/\.(com|fr)\b/g, "_$1").matchAll(/\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d+)\s+produits\b[^.:]*:([^.]*)/gi)) {
       const annonce = NB[m[1].toLowerCase()] ?? parseInt(m[1], 10);

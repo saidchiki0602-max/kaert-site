@@ -6,6 +6,12 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 
 ## Décembre 2026
 
+**15 déc.**
+
+- Site — MOEpilote renommé Ōvro partout (menu, pied de page, page produit, accueil, guides, données lues par Google et les IA). La page passe de /moepilote/ à /ovro/ et l'ancienne adresse renvoie vers la nouvelle. Pourquoi : un autre logiciel de maîtrise d'œuvre s'appelle déjà MOE.Pilote ; le site du produit est sur ovro.fr
+- Site — 4 descriptions ramenées sous 155 caractères (VosMaîtresdŒuvre, ArtisanDispo, Guides, À propos) et description des mentions légales complétée. Pourquoi : Google coupe au-delà
+- Site — Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne
+
 **14 déc.**
 
 - Site — Claré ajouté discrètement : une ligne « Hors bâtiment » dans « À propos », un lien dans le pied de page, Claré ajouté aux marques dans le code lu par Google. Pourquoi : relier Claré à sa société mère pour Google et les IA, sans brouiller le positionnement bâtiment

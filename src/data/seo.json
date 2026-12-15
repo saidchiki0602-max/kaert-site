@@ -26,7 +26,7 @@
     "intention": "Un artisan qui perd ses soirées sur les devis et cherche un outil. Intention commerciale forte, concurrence forte (Obat, Tolteck, Batappli).",
     "pourquoi": "On ne gagne pas « logiciel devis artisan » de front contre des acteurs installés ; on prend la longue traîne par la différence : « devis dicté », « devis en 30 secondes », « facture fournisseur vérifiée ». Le titre garde « devis dicté, commandes, factures » pour couvrir les trois besoins ; la FAQ reprend les questions exactes (« Combien coûte », « facturation électronique », « 30 secondes »)."
   },
-  "moepilote": {
+  "ovro": {
     "requete": "logiciel maître d'œuvre",
     "variantes": [
       "compte rendu de chantier",
@@ -149,7 +149,7 @@
     "pourquoi": "La page répond en une phrase à « qu'est-ce que Kaërt » (ce que les IA citent), donne les faits (SAS, 2024, Bretagne, fondateur) et les dates. Elle porte le schema Organization avec l'adresse pour le référencement local."
   },
   "demo": {
-    "requete": "démo MOEpilote",
+    "requete": "démo Ōvro",
     "variantes": [
       "demander une démo Kaërt",
       "contact Kaërt"
@@ -178,6 +178,6 @@
       "attestation décennale avant de signer le marché"
     ],
     "intention": "Un maître d'œuvre ou une entreprise principale qui a une attestation entre les mains avant de signer un marché et veut savoir quoi regarder. Intention pratique, immédiate.",
-    "pourquoi": "La requête est plus cherchée que « logiciel maître d'œuvre » et les réponses en ligne viennent surtout de comparateurs d'assurance, tournés vers le particulier. L'angle professionnel (lot par lot, sous-traitance, limites du contrat) est peu couvert ; le guide renvoie vers MOEpilote, qui fait ce contrôle."
+    "pourquoi": "La requête est plus cherchée que « logiciel maître d'œuvre » et les réponses en ligne viennent surtout de comparateurs d'assurance, tournés vers le particulier. L'angle professionnel (lot par lot, sous-traitance, limites du contrat) est peu couvert ; le guide renvoie vers Ōvro, qui fait ce contrôle."
   }
 }

@@ -7,7 +7,7 @@ const steps = [
   ['Estimer', "L'agent chiffre les travaux à la visite et chiffre la sortie de passoire", 'ValoTravaux', '/valotravaux/', 'Un projet cadré et un acheteur décidé'],
   ['Confier', "Le particulier confie son projet à un courtier en travaux, ou compare jusqu'à trois maîtres d'œuvre", 'CourtierTravaux · VosMaîtresdŒuvre', '/courtiertravaux/', 'Un dossier cohérent : budget, surface, délai'],
   ['Réaliser', "L'artisan devise, commande, planifie, facture", 'Kōv', '/kov/', 'Devis, planning, factures dans le dossier'],
-  ['Piloter', "Le maître d'œuvre pilote et son client suit dans son espace ; ou le particulier pilote lui-même", 'MOEpilote · Travaux Sans Piège', '/moepilote/', 'Comptes rendus, photos, décisions, paiements'],
+  ['Piloter', "Le maître d'œuvre pilote et son client suit dans son espace ; ou le particulier pilote lui-même", 'Ōvro · Travaux Sans Piège', '/ovro/', 'Comptes rendus, photos, décisions, paiements'],
   ['Réceptionner', 'Réserves, PV, garanties, carnet du logement', 'Tous', '/le-chantier/', 'Le dossier de la maison, conservé dix ans'],
   ['Acter', 'Le notaire trouve les pièces au lieu de les réclamer', 'Conformité Travaux', '/conformite-travaux/', 'Un acte sans report'],
 ];
@@ -29,8 +29,8 @@ const steps = [
   <div class="eyebrow" style="color:var(--mist)">Trois exemples concrets</div>
   <h2 style="margin:14px 0 28px;font-size:clamp(1.8rem,3.6vw,2.8rem);max-width:26ch">Le dossier du bien : les travaux se transmettent, ils ne se refont pas.</h2>
   <div class="grid2" style="grid-template-columns:repeat(3,1fr)">
-    <div class="box" style="background:var(--slate2);border-color:var(--granite)"><div class="meta" style="color:var(--mist)">Kōv ↔ MOEpilote</div><p style="color:var(--chalk);font-size:1.05rem">L'artisan sur Kōv reçoit les plans à l'indice C du maître d'œuvre sur MOEpilote, avec accusé de lecture. Plus de « je n'avais pas la dernière version ».</p></div>
-    <div class="box" style="background:var(--slate2);border-color:var(--granite)"><div class="meta" style="color:var(--mist)">MOEpilote ↔ Kōv</div><p style="color:var(--chalk);font-size:1.05rem">Le client du maître d'œuvre voit, dans son espace, la facture de l'artisan et le visa du maître d'œuvre sur la même ligne. Il paie ce qui est vérifié.</p></div>
+    <div class="box" style="background:var(--slate2);border-color:var(--granite)"><div class="meta" style="color:var(--mist)">Kōv ↔ Ōvro</div><p style="color:var(--chalk);font-size:1.05rem">L'artisan sur Kōv reçoit les plans à l'indice C du maître d'œuvre sur Ōvro, avec accusé de lecture. Plus de « je n'avais pas la dernière version ».</p></div>
+    <div class="box" style="background:var(--slate2);border-color:var(--granite)"><div class="meta" style="color:var(--mist)">Ōvro ↔ Kōv</div><p style="color:var(--chalk);font-size:1.05rem">Le client du maître d'œuvre voit, dans son espace, la facture de l'artisan et le visa du maître d'œuvre sur la même ligne. Il paie ce qui est vérifié.</p></div>
     <div class="box" style="background:var(--slate2);border-color:var(--granite)"><div class="meta" style="color:var(--mist)">Conformité Travaux</div><p style="color:var(--chalk);font-size:1.05rem">Le notaire, cinq ans plus tard, consulte le dossier de la maison : permis, déclaration d'achèvement, PV de réception, attestations d'assurance, garanties encore courantes. Rien à réclamer, aucun rendez-vous reporté, aucune somme séquestrée en attendant une pièce.</p></div>
   </div>
 </div></section>
