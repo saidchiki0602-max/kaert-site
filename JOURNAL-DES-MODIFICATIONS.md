@@ -4,6 +4,9 @@ Site : kaertgroupe.com · Marque : logos, bannières, réseaux
 
 Chaque changement mis en ligne, du plus récent au plus ancien, en français simple. À partir du 10 décembre 2026, chaque entrée dit aussi pourquoi le changement a été fait quand ce n'est pas évident.
 
+## 21 décembre 2026
+- Accueil : la carte Ōvro pointe maintenant vers ovro.fr (au lieu de la page interne /ovro/, qui reste dans le pied de page). Pourquoi : ovro.fr avait 26 pages « détectées, non indexées » par Google et aucun lien depuis l'accueil de Kaërt.
+
 ## Décembre 2026
 
 **15 déc.**
