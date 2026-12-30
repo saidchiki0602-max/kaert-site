@@ -9,9 +9,15 @@
     "preview": "PUBLIC_PREVIEW=1 astro build --outDir dist-preview",
     "audit": "node scripts/audit.mjs dist",
     "audit:preview": "node scripts/audit.mjs dist-preview",
-    "check": "npm run build && npm run audit"
+    "ecran": "node scripts/controle-ecran.mjs dist",
+    "en-ligne": "node scripts/controle-en-ligne.mjs",
+    "check": "npm run build && npm run audit && npm run ecran"
   },
   "dependencies": {
     "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1"
   }
 }

@@ -27,6 +27,10 @@ jobs:
           PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
       - name: Audit SEO / GEO
         run: node scripts/audit.mjs dist
+        env:
+          PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
+      - name: Contrôle à l'écran (téléphone, tablette, ordinateur)
+        run: node scripts/controle-ecran.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -49,3 +53,15 @@ jobs:
           node-version: 22
       - name: Prévenir Bing / IndexNow
         run: node scripts/indexnow.mjs
+  en-ligne:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Contrôle du site publié
+        run: sleep 60 && node scripts/controle-en-ligne.mjs

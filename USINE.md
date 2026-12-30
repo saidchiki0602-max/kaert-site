@@ -12,7 +12,7 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 
 ## Commandes
 - `npm run preview` — build d'aperçu (fichiers plats, liens relatifs) pour relecture.
-- `npm run check` — build de production + audit. C'est ce que fait GitHub Actions avant de publier.
+- `npm run check` — build de production + audit + contrôle à l'écran. C'est ce que fait GitHub Actions avant de publier.
 
 ## Règles du gabarit (valables pour les 5 sites suivants)
 1. Chaque page répond à la question principale dans ses deux premières lignes.
@@ -41,6 +41,15 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 5. Google Search Console : propriété validée, sitemap envoyé, demande d'indexation des nouvelles pages. Le rapport « IA générative » (bêta) donne les pages affichées dans les réponses IA de Google.
 6. Bing Webmaster Tools : importer le site depuis la Search Console, puis envoyer le sitemap à la main (l'import ne le reprend pas pour une propriété de domaine). Bing alimente ChatGPT et Copilot ; sa rubrique « AI Performance » donne les citations. Premières données sous 48 heures.
 7. Relever les deux rapports IA trois à quatre semaines après la mise en ligne : les citations suivent le classement, elles ne le précèdent pas.
+
+## Contrôle qualité : les 70 critères (30 décembre 2026)
+Réglages de chaque site : `src/data/controle.json`, à remplir à la création (nom, adresse, téléphone, commerce local, page contact, anciennes marques, anciennes adresses). `contrasteBloquant` est à `false` pour kaertgroupe.com seulement ; ne pas mettre cette ligne pour un nouveau site.
+1. `scripts/audit.mjs` + `scripts/regles.mjs` : les fichiers construits. Bloque la publication.
+2. `scripts/controle-ecran.mjs` : les pages dans Chrome (360, 390, 768 et 1280 px, clair et sombre). Bloque la publication.
+3. `scripts/controle-en-ligne.mjs` : le site publié (https, domaine, redirections, robots des IA, liens externes, mails, vitesse). Lancé après chaque publication ; une erreur met la publication en rouge sur GitHub, sans retirer le site.
+4. À la main : liste « Webenvue 2.0, contrôle à la main », 24 points qu'une machine ne juge pas.
+- Page de service : ajouter `"type": "service"` dans `seo.json` pour exiger le balisage Service.
+- Une note sous 3/5 ou une image sans texte alternatif bloque désormais.
 
 ## Agents prévus
 - **Audit** (fait) : à chaque build.

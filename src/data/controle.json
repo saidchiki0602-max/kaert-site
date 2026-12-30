@@ -1,0 +1,17 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. À remplir à la création de chaque site. Un champ vide désactive le contrôle correspondant, sauf mention contraire.",
+  "site": "https://kaertgroupe.com",
+  "nom": "Kaërt Groupe",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": { "rue": "13 rue de la Basse Ville", "codePostal": "35190", "ville": "Québriac" },
+  "siren": "",
+  "pageContact": "demo",
+  "liensAction": ["/demo/", "#demo"],
+  "pagesSansAction": ["404", "mentions-legales", "confidentialite"],
+  "anciennesMarques": ["e-POLAZ", "EPOLAZ", "MOEpilote", "MonChantier"],
+  "mesure": "evenements_sites",
+  "contrasteBloquant": false,
+  "domaineEmail": "kaertgroupe.com",
+  "redirections": { "/moepilote/": "/ovro/" }
+}

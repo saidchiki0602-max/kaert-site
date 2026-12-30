@@ -1,8 +1,10 @@
 // Audit SEO / GEO + étude de pertinence. Usage : node scripts/audit.mjs dist
 // Sortie : rapport console, page dist/audit/index.html (noindex), code 1 si erreur bloquante.
 import fs from 'node:fs'; import path from 'node:path';
+import { regles } from './regles.mjs';
 const dir = process.argv[2] || 'dist';
 const seo = JSON.parse(fs.readFileSync('src/data/seo.json', 'utf8'));
+const conf = JSON.parse(fs.readFileSync('src/data/controle.json', 'utf8'));
 // parcourt les sous-dossiers : le build de production sort /kov/index.html, l'aperçu sort kov.html
 const walk = (d, base = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => {
   const rel = base ? base + '/' + e.name : e.name;
@@ -65,10 +67,10 @@ for (const f of files) {
     // sous-titres : h2/h3 hors FAQ qui reprennent la requête ou une variante (ce que les gens tapent), pas seulement des accroches
     const subs = [...h2s, ...h3s].filter(x => !/^questions? fr[ée]quentes?/i.test(x));
     kw.subs = subs.filter(x => has(x, q) || s.variantes.some(v => has(x, v)));
-    if (score < 3 && !legal && p !== 'demo' && p !== 'guides') warns.push(`${p}: requête « ${q} » peu présente (score ${score}/5 : titre ${kw.title ? 'oui' : 'non'}, h1 ${kw.h1 ? 'oui' : 'non'}, description ${kw.desc ? 'oui' : 'non'}, corps ×${kw.body})`);
-  } else if (!legal) warns.push(`${p}: pas d'entrée dans seo.json (requête visée non définie)`);
-  pages.push({ page: p, title, desc, h1s, h2s, h3s, dead, fauxTitres, canonical, lds, words, faqN, broken, imgsNoAlt, kw, legal, snippet, uiNoise, hasAddr, ownN });
-  if (!title) errs.push(`${p}: pas de <title>`); else if (title.length > 65) warns.push(`${p}: title ${title.length} caractères (> 60)`);
+    if (score < 3 && !legal && p !== 'demo' && p !== 'guides') errs.push(`${p}: requête « ${q} » peu présente (score ${score}/5 : titre ${kw.title ? 'oui' : 'non'}, h1 ${kw.h1 ? 'oui' : 'non'}, description ${kw.desc ? 'oui' : 'non'}, corps ×${kw.body})`);
+  } else if (!legal) errs.push(`${p}: pas d'entrée dans seo.json (requête visée non définie)`);
+  pages.push({ page: p, html: h, title, desc, h1s, h2s, h3s, dead, fauxTitres, canonical, lds, words, faqN, broken, imgsNoAlt, kw, legal, snippet, uiNoise, hasAddr, ownN });
+  if (!title) errs.push(`${p}: pas de <title>`); else if (title.length > 65) errs.push(`${p}: title ${title.length} caractères (> 65)`); else if (title.length > 60) warns.push(`${p}: title ${title.length} caractères (viser 60)`);
   if (!desc) errs.push(`${p}: pas de description`); else if (desc.length > 155) errs.push(`${p}: description ${desc.length} caractères (> 155)`);
   if (h1s.length !== 1 && p !== 'demo') (legal ? warns : errs).push(`${p}: ${h1s.length} <h1> (il en faut un)`);
   if (!canonical) errs.push(`${p}: pas de canonical`);
@@ -90,12 +92,14 @@ for (const f of files) {
   if (dead.length) errs.push(`${p}: lien(s) qui ne mène(nt) nulle part → ${[...new Set(dead)].join(', ')}`);
   if (fauxTitres.length && !legal) errs.push(`${p}: ${fauxTitres.length} titre(s) de bloc en gras au lieu d'un h2/h3 → « ${fauxTitres[0]} »…`);
   if (kw && !legal && !SANS_REQUETE_SOUS_TITRES.has(p) && kw.subs.length < 2) errs.push(`${p}: ${kw.subs.length} sous-titre (h2/h3) sur la requête « ${kw.q} » ou ses variantes (il en faut 2)`);
-  if (imgsNoAlt) warns.push(`${p}: ${imgsNoAlt} image(s) sans alt`);
+  if (imgsNoAlt) errs.push(`${p}: ${imgsNoAlt} image(s) sans alt`);
   if (uiNoise.length) warns.push(`${p}: texte d'interface lisible par Google (peut finir dans l'extrait) → ${uiNoise.join(', ')}`);
   if (hasAddr && !legal) warns.push(`${p}: adresse postale dans le texte de la page (Google peut l'afficher dans l'extrait)`);
-  if (!legal && p !== '404' && sitemap && !sitemap.includes(`/${p === 'index' ? '' : p + '/'}<`)) warns.push(`${p}: absente du sitemap`);
+  if (!legal && p !== '404' && sitemap && !sitemap.includes(`/${p === 'index' ? '' : p + '/'}<`)) errs.push(`${p}: absente du sitemap`);
   if (!legal && p !== '404' && p !== 'index' && llms && !llms.includes(`/${p}/`)) warns.push(`${p}: absente de llms.txt`);
 }
+// règles ajoutées : voir scripts/regles.mjs et src/data/controle.json
+const plus = regles(dir, pages, seo, conf); errs.push(...plus.errs); warns.push(...plus.warns);
 // console
 console.log(`\nAudit SEO/GEO — ${pages.length} pages\n`);
 console.table(pages.map(({ page, title, desc, h1s, lds, words, faqN, kw, ownN }) => ({ page, titre: title.length, desc: desc.length, h1: h1s.length, 'JSON-LD': lds.join('+'), mots: words, propres: ownN, FAQ: faqN, requête: kw ? `${kw.score}/5` : '—' })));

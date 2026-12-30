@@ -13,7 +13,7 @@ const guides = data.guides;
 </div></header>
 <section class="sec"><div class="wrap">
   <div class="grid2">
-    {guides.map((g: any, i: number) => <article class="box"><div class="meta">Guide {i + 1} · {g.who} <span class="pill">{g.slug ? 'En ligne' : 'Bientôt'}</span></div><h3>{g.slug ? <a href={L(`/guides/${g.slug}/`)}>{g.t}</a> : g.t}</h3><p style="margin-top:12px">{g.r}</p>{g.slug ? <p style="margin-top:10px"><a href={L(`/guides/${g.slug}/`)}>Lire le guide →</a></p> : <p style="margin-top:10px">Renvoie vers <a href={L(g.href)}>{g.lab}</a>.</p>}</article>)}
+    {guides.map((g: any, i: number) => <article class="box"><div class="meta">Guide {i + 1} · {g.who} <span class="pill">{g.slug ? 'En ligne' : 'Bientôt'}</span></div><h2>{g.slug ? <a href={L(`/guides/${g.slug}/`)}>{g.t}</a> : g.t}</h2><p style="margin-top:12px">{g.r}</p>{g.slug ? <p style="margin-top:10px"><a href={L(`/guides/${g.slug}/`)}>Lire le guide →</a></p> : <p style="margin-top:10px">Renvoie vers <a href={L(g.href)}>{g.lab}</a>.</p>}</article>)}
   </div>
 </div></section>
 <Faq title={data.faq.title} items={data.faq.items.map((i: any) => [i.q, i.a] as [string, string])} />
