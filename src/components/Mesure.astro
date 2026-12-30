@@ -10,20 +10,69 @@ const EP = BASE + '/rest/v1/evenements_sites';
 ---
 {K && <script is:inline define:vars={{ K, EP, S: site }}>
 (function () {
+  // Ne pas compter cet appareil : adresse du site + #ne-pas-compter (ce site) ou #ne-pas-compter-partout (tous les sites du groupe, l'un après l'autre).
+  // Seul ce choix est gardé, dans le navigateur, sous « mesure-refus ». #me-compter l'annule.
+  var SITES = [['kaertgroupe.com', 'Kaërt Groupe'], ['ovro.fr', 'Ōvro'], ['conformitetravaux.com', 'Conformité Travaux'], ['travauxsanspiege.fr', 'Travaux Sans Piège'], ['clareapp.fr', 'Claré']];
+  var refus = false;
+  try { refus = localStorage.getItem('mesure-refus') === '1'; } catch (e) {}
+  function choix() {
+    var h = location.hash, partout = h === '#ne-pas-compter-partout';
+    if (h !== '#ne-pas-compter' && !partout && h !== '#me-compter') return;
+    var non = h !== '#me-compter', garde = false;
+    try { if (non) localStorage.setItem('mesure-refus', '1'); else localStorage.removeItem('mesure-refus'); garde = (localStorage.getItem('mesure-refus') === '1') === non; } catch (e) {}
+    refus = non;
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    var hote = location.hostname.replace(/^www\./, ''), i = -1;
+    SITES.forEach(function (s, n) { if (s[0] === hote) i = n; });
+    var suivant = partout && garde && SITES[i + 1];
+    var t = !garde ? 'Votre navigateur refuse de garder ce choix (navigation privée ?).'
+      : !non ? 'Vos visites sur ce site sont de nouveau comptées.'
+      : 'Vos visites sur ce site ne sont plus comptées, sur cet appareil.';
+    if (partout && garde) t = (i + 1) + ' / ' + SITES.length + ' — ' + t + (suivant ? '' : ' C’est terminé.');
+    var a = document.getElementById('mesure-choix'); if (a) a.remove();
+    var b = document.createElement('div'); b.id = 'mesure-choix'; b.setAttribute('role', 'status');
+    b.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;margin:0 auto;max-width:520px;box-sizing:border-box;padding:16px 18px;border-radius:12px;background:#1C1A24;color:#fff;font:16px/1.45 system-ui,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.35)';
+    var p = document.createElement('p'); p.textContent = t; p.style.cssText = 'margin:0 0 12px;color:#fff;font:inherit'; b.appendChild(p);
+    var bt = 'display:inline-block;min-height:44px;box-sizing:border-box;margin:0;padding:10px 18px;border:0;border-radius:8px;background:#fff;color:#1C1A24;font:600 16px/24px system-ui,Arial,sans-serif;text-decoration:none;cursor:pointer';
+    var c = document.createElement(suivant ? 'a' : 'button'); c.style.cssText = bt;
+    if (suivant) { c.href = 'https://' + suivant[0] + '/#ne-pas-compter-partout'; c.textContent = 'Continuer : ' + suivant[1]; }
+    else { c.type = 'button'; c.textContent = 'Fermer'; c.addEventListener('click', function () { b.remove(); }); }
+    b.appendChild(c); document.body.appendChild(b);
+  }
+  if (document.body) choix(); else document.addEventListener('DOMContentLoaded', choix);
+  window.addEventListener('hashchange', choix);
+
   var ua = navigator.userAgent || '';
-  if (navigator.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(ua)) return;
+  if (navigator.webdriver || !ua || /bot|crawl|spider|slurp|preview|lighthouse|headless|phantom|puppeteer|playwright|python|curl|wget|scrap|monitor|uptime|pingdom|facebookexternalhit/i.test(ua)) return;
+  if (navigator.languages && !navigator.languages.length) return;
   if (/^(localhost|127\.|\[::1\])/.test(location.hostname)) return;
   var app = /Mobi|Android|iPhone|iPad/i.test(ua) ? 'mobile' : 'ordinateur';
   var org = null;
   try { if (document.referrer) { var h = new URL(document.referrer).hostname; if (h && h !== location.hostname) org = h.slice(0, 120); } } catch (e) {}
-  function send(type, cible) {
+  // Rien ne part avant un signe de vraie visite : un geste (doigt, souris, clavier) ou 5 secondes de page affichée.
+  var attente = [], humain = false;
+  function poster(l) {
+    if (refus) return;
     try {
       fetch(EP, { method: 'POST', keepalive: true,
         headers: { 'Content-Type': 'application/json', apikey: K, Authorization: 'Bearer ' + K, Prefer: 'return=minimal' },
-        body: JSON.stringify({ site: S, type: type, page: location.pathname.slice(0, 300), cible: cible ? String(cible).slice(0, 300) : null, origine: org, appareil: app })
+        body: JSON.stringify(l)
       }).catch(function () {});
     } catch (e) {}
   }
+  function send(type, cible) {
+    var l = { site: S, type: type, page: location.pathname.slice(0, 300), cible: cible ? String(cible).slice(0, 300) : null, origine: org, appareil: app };
+    if (humain) poster(l); else attente.push(l);
+  }
+  var GESTES = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'mousemove'];
+  function valider() {
+    if (humain) return; humain = true;
+    GESTES.forEach(function (g) { window.removeEventListener(g, geste, true); });
+    clearInterval(horloge); attente.splice(0).forEach(poster);
+  }
+  function geste(e) { if (e.isTrusted) valider(); }
+  GESTES.forEach(function (g) { window.addEventListener(g, geste, { capture: true, passive: true }); });
+  var vu = 0, horloge = setInterval(function () { if (document.visibilityState === 'visible' && ++vu >= 5) valider(); }, 1000);
   window.mesure = send;
   send('vue');
   document.addEventListener('click', function (e) {
