@@ -43,7 +43,7 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 7. Relever les deux rapports IA trois à quatre semaines après la mise en ligne : les citations suivent le classement, elles ne le précèdent pas.
 
 ## Contrôle qualité : les 70 critères (30 décembre 2026)
-Réglages de chaque site : `src/data/controle.json`, à remplir à la création (nom, adresse, téléphone, commerce local, page contact, anciennes marques, anciennes adresses). `contrasteBloquant` est à `false` pour kaertgroupe.com seulement ; ne pas mettre cette ligne pour un nouveau site.
+Réglages de chaque site : `src/data/controle.json`, à remplir à la création (nom, adresse, téléphone, commerce local, page contact, anciennes marques, anciennes adresses). Couleurs de marque : une nuance `-t` pour les petits textes et `-b` sous le texte blanc quand la couleur d'origine est trop pâle ou trop foncée.
 1. `scripts/audit.mjs` + `scripts/regles.mjs` : les fichiers construits. Bloque la publication.
 2. `scripts/controle-ecran.mjs` : les pages dans Chrome (360, 390, 768 et 1280 px, clair et sombre). Bloque la publication.
 3. `scripts/controle-en-ligne.mjs` : le site publié (https, domaine, redirections, robots des IA, liens externes, mails, vitesse). Lancé après chaque publication ; une erreur met la publication en rouge sur GitHub, sans retirer le site.

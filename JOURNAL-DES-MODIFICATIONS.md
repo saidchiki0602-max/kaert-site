@@ -7,6 +7,7 @@ Chaque changement mis en ligne, du plus récent au plus ancien, en français sim
 ## Décembre 2026
 - 30 déc. — Contrôle automatique élargi : règles ajoutées sur les fichiers, contrôle dans un vrai navigateur, contrôle du site après publication. Pourquoi : porter dans le modèle Webenvue 2.0 les critères de qualité qu'une machine peut vérifier.
 - 30 déc. — Corrections trouvées par ce contrôle : phrase interne « À adapter si l'hébergeur change » retirée des mentions légales, titres des guides remis au bon niveau pour Google (sans changement visible), bouton « Copier l'adresse » agrandi pour le doigt.
+- 30 déc. — Couleurs : petits textes et boutons des pages produit ajustés pour être lisibles en clair et en sombre (nuance plus foncée ou plus claire de la couleur de marque), petits textes gris de l'accueil éclaircis. Les logos ne changent pas.
 - 21 déc. — Accueil : la carte Ōvro pointe maintenant vers ovro.fr (au lieu de la page interne /ovro/, qui reste dans le pied de page). Pourquoi : ovro.fr avait 26 pages « détectées, non indexées » par Google et aucun lien depuis l'accueil de Kaërt.
 
 **15 déc.**

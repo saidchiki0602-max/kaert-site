@@ -11,7 +11,6 @@
   "pagesSansAction": ["404", "mentions-legales", "confidentialite"],
   "anciennesMarques": ["e-POLAZ", "EPOLAZ", "MOEpilote", "MonChantier"],
   "mesure": "evenements_sites",
-  "contrasteBloquant": false,
   "domaineEmail": "kaertgroupe.com",
   "redirections": { "/moepilote/": "/ovro/" }
 }

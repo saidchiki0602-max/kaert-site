@@ -2,13 +2,16 @@
 :root{
   --chalk:#FFFFFF;--chalk2:#F2F2F2;--slate:#0A0A0A;--slate2:#161616;--granite:#6E6E6E;--mist:#A8A8A8;--line:#DADADA;
   --orange:#0A0A0A;--orange2:#FFFFFF;
-  --kov:#4A7FA5;--moe:#2B4A8B;--mc:#D95F2B;--esti:#1A5C3A;--ct:#C8F56A;--not:#6B4E9B;--vmo:#A8691F;
+  --kov:#4A7FA5;--moe:#2B4A8B;--mc:#D95F2B;--esti:#1A5C3A;--ct:#C8F56A;--not:#6B4E9B;--vmo:#A8691F;--urgence:#F97316;
+  /* nuances lisibles (4,5:1) des couleurs de marque : -t pour un petit texte, -b pour un fond sous du texte blanc. Les logos gardent la couleur d'origine. */
+  --kov-t:#437396;--mc-t:#B84E21;--vmo-t:#9C611D;--urgence-t:#B94E05;
+  --kov-b:#437396;--mc-b:#B84E21;--vmo-b:#9C611D;--urgence-b:#B94E05;
   --bg:var(--chalk);--bg2:#F7F7F7;--fg:var(--slate);--fg2:#555555;
   --display:'Bricolage Grotesque',Impact,'Arial Black',sans-serif;--body:'Instrument Sans',system-ui,sans-serif;
   color-scheme:light;
 }
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0A0A;--bg2:#141414;--fg:#FFFFFF;--fg2:#B5B5B5;--line:#2A2A2A;--chalk2:#161616;--granite:#9A9A9A;--orange:#FFFFFF;--orange2:#0A0A0A;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0A0A0A;--bg2:#141414;--fg:#FFFFFF;--fg2:#B5B5B5;--line:#2A2A2A;--chalk2:#161616;--granite:#9A9A9A;--orange:#FFFFFF;--orange2:#0A0A0A;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0A0A;--bg2:#141414;--fg:#FFFFFF;--fg2:#B5B5B5;--line:#2A2A2A;--chalk2:#161616;--granite:#9A9A9A;--orange:#FFFFFF;--orange2:#0A0A0A;--kov-t:#4E87AF;--moe-t:#5C80CC;--mc-t:#D95F2B;--esti-t:#29925C;--not-t:#8F75B9;--vmo-t:#B67222;--urgence-t:#F97316;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A0A0A;--bg2:#141414;--fg:#FFFFFF;--fg2:#B5B5B5;--line:#2A2A2A;--chalk2:#161616;--granite:#9A9A9A;--orange:#FFFFFF;--orange2:#0A0A0A;--kov-t:#4E87AF;--moe-t:#5C80CC;--mc-t:#D95F2B;--esti-t:#29925C;--not-t:#8F75B9;--vmo-t:#B67222;--urgence-t:#F97316;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -72,6 +75,7 @@ a{color:inherit}
 .prod{background:var(--slate);color:var(--chalk);padding-block:clamp(60px,9vw,120px)}
 .prod h2{color:var(--chalk)}
 .prod .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.prod .head .eyebrow{color:var(--mist)}
 .prod .head p{color:var(--mist);max-width:40ch}
 .shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--granite)}
 .pc{background:var(--slate);padding:34px 28px;display:flex;flex-direction:column;gap:18px;min-height:360px;position:relative;transition:background .2s}
@@ -115,7 +119,7 @@ a{color:inherit}
 .tl b,.tl h3{display:block;font-family:var(--display);font-size:1.4rem;letter-spacing:-.02em;margin:8px 0 8px;line-height:1.1}
 .tl p{color:var(--fg2);font-size:.95rem}
 .tl .go{display:inline-block;margin-top:16px;font-weight:700;border-bottom:2px solid var(--fg)}
-.tl.soon{opacity:.6}
+.tl.soon h3,.tl.soon p{color:var(--fg2)}
 .tl.soon .go{border-color:var(--line);color:var(--fg2)}
 @media(max-width:900px){.tools{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.tools{grid-template-columns:1fr}}
@@ -250,11 +254,11 @@ footer .cols .soc i{font-style:normal;opacity:.6}
 /* couleur du produit sur sa page : 3 endroits, pas plus */
 .ph h1{position:relative;padding-bottom:22px}
 .ph h1::after{content:'';position:absolute;left:0;bottom:0;width:88px;height:8px;background:var(--c,var(--fg))}
-.ph .st{border-color:var(--c,var(--fg));color:var(--c,var(--fg))}
-.ph .cta .btn.p,.pr .box .btn.p{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}
-.ph .cta .btn.p:hover,.pr .box .btn.p:hover{background:transparent;color:var(--c,var(--fg))}
-.oui .card .it .y{background:var(--c,var(--chalk));color:#fff}
-.feat .g .n{opacity:1;color:var(--c,var(--fg))}
+.ph .st{border-color:var(--c-t,var(--fg));color:var(--c-t,var(--fg))}
+.ph .cta .btn.p,.pr .box .btn.p{background:var(--c-b,var(--fg));border-color:var(--c-b,var(--fg));color:#fff}
+.ph .cta .btn.p:hover,.pr .box .btn.p:hover{background:transparent;color:var(--c-t,var(--fg))}
+.oui .card .it .y{background:var(--c-b,var(--chalk));color:#fff}
+.feat .g .n{opacity:1;color:var(--c-t,var(--fg))}
 /* le chantier : histoire en 6 temps */
 .flow-intro{color:var(--fg2);font-size:1.1rem;max-width:62ch;margin-top:16px}
 .story{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--fg);border:2px solid var(--fg);counter-reset:none}

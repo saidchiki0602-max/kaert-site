@@ -11,8 +11,10 @@ interface Props {
   cta: { label: string; href: string; note?: string };
 }
 const { who, title, sub, status, color, featsTitle, feats, oui, client, price, cta } = Astro.props;
+const nom = (color.match(/--([a-z]+)/) || [])[1]; // --kov → --kov-t (texte) et --kov-b (fond de bouton)
+const teintes = nom ? `--c:${color};--c-t:var(--${nom}-t,${color});--c-b:var(--${nom}-b,${color})` : `--c:${color};--c-t:${color};--c-b:${color}`;
 ---
-<div class="product" style={`--c:${color}`}>
+<div class="product" style={teintes}>
 <header class="ph"><div class="wrap">
   <div class="who">{who} <span class="st" style="margin-left:10px">{status}</span></div>
   <div class="lgwrap"><slot name="logo" /></div>
