@@ -5,6 +5,7 @@ Site : kaertgroupe.com · Marque : logos, bannières, réseaux
 Chaque changement mis en ligne, du plus récent au plus ancien, en français simple. À partir du 10 décembre 2026, chaque entrée dit aussi pourquoi le changement a été fait quand ce n'est pas évident.
 
 ## Décembre 2026
+- 30 déc. — Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
 - 30 déc. — Contrôle aligné sur les 82 critères et regroupé dans le dossier `controle/`, identique sur tous les sites du groupe.
 - 30 déc. — Pages Kōv, Ōvro, Travaux Sans Piège et Conformité Travaux : le nom du produit est maintenant dans le grand titre (H1), le gain passe dans la phrase du dessous. Pourquoi : ces pages visent la recherche du nom de marque.
 - 30 déc. — Contrôle automatique élargi : règles ajoutées sur les fichiers, contrôle dans un vrai navigateur, contrôle du site après publication. Pourquoi : porter dans le modèle Webenvue 2.0 les critères de qualité qu'une machine peut vérifier.
