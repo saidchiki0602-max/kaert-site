@@ -1,0 +1,49 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "site": "https://kaertgroupe.com",
+  "nom": "Kaërt Groupe",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {
+    "rue": "13 rue de la Basse Ville",
+    "codePostal": "35190",
+    "ville": "Québriac"
+  },
+  "pageContact": "demo",
+  "liensAction": [
+    "/demo/",
+    "#demo"
+  ],
+  "pagesSansAction": [
+    "404",
+    "mentions-legales",
+    "confidentialite"
+  ],
+  "anciennesMarques": [
+    "e-POLAZ",
+    "EPOLAZ",
+    "MOEpilote",
+    "MonChantier"
+  ],
+  "mesure": "evenements_sites",
+  "domaineEmail": "kaertgroupe.com",
+  "redirections": {
+    "/moepilote/": "/ovro/"
+  },
+  "recherches": "src/data/seo.json",
+  "marque": "Kaërt",
+  "pagesSansRecherche": [
+    "demo",
+    "a-propos"
+  ],
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd Chiki"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:"
+    ]
+  ]
+}

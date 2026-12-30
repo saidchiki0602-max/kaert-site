@@ -42,14 +42,17 @@ Ce dépôt est le premier site produit par le modèle Webenvue 2.0 : **gabarit +
 6. Bing Webmaster Tools : importer le site depuis la Search Console, puis envoyer le sitemap à la main (l'import ne le reprend pas pour une propriété de domaine). Bing alimente ChatGPT et Copilot ; sa rubrique « AI Performance » donne les citations. Premières données sous 48 heures.
 7. Relever les deux rapports IA trois à quatre semaines après la mise en ligne : les citations suivent le classement, elles ne le précèdent pas.
 
-## Contrôle qualité : les 70 critères (30 décembre 2026)
-Réglages de chaque site : `src/data/controle.json`, à remplir à la création (nom, adresse, téléphone, commerce local, page contact, anciennes marques, anciennes adresses). Couleurs de marque : une nuance `-t` pour les petits textes et `-b` sous le texte blanc quand la couleur d'origine est trop pâle ou trop foncée.
-1. `scripts/audit.mjs` + `scripts/regles.mjs` : les fichiers construits. Bloque la publication.
-2. `scripts/controle-ecran.mjs` : les pages dans Chrome (360, 390, 768 et 1280 px, clair et sombre). Bloque la publication.
-3. `scripts/controle-en-ligne.mjs` : le site publié (https, domaine, redirections, robots des IA, liens externes, mails, vitesse). Lancé après chaque publication ; une erreur met la publication en rouge sur GitHub, sans retirer le site.
-4. À la main : liste « Webenvue 2.0, contrôle à la main », 24 points qu'une machine ne juge pas.
+## Contrôle qualité : les 82 critères (30 décembre 2026)
+Dossier `controle/`, identique sur tous les sites. On le copie tel quel dans un nouveau site ; seul `reglages.json` change. Toute amélioration se fait ici, dans `kaert-site`, puis se recopie partout.
+1. `controle/reglages.json` : réglages du site, à remplir à la création (nom, marque, adresse, téléphone, commerce local, page contact, boutons d'action, anciennes marques, anciennes adresses).
+2. `controle/fichiers.mjs` : les fichiers construits. Bloque la publication.
+3. `controle/ecran.mjs` : les pages dans Chrome (360, 390, 768 et 1280 px, clair et sombre). Bloque la publication.
+4. `controle/en-ligne.mjs` : le site publié (https, domaine, redirections, robots des IA, liens externes, mails, vitesse). Après chaque publication ; une erreur met la publication en rouge sur GitHub, sans retirer le site.
+5. `controle/connus.json` (s'il existe) : défauts déjà connus d'un site ancien. Ils ne bloquent pas, tout nouveau défaut bloque. On retire une ligne dès qu'elle est corrigée. Un nouveau site n'a pas ce fichier.
+6. À la main : liste « Webenvue 2.0, contrôle à la main », 26 points avec leur numéro dans les 82 critères.
+- H1 : il porte la recherche visée ; le gain du client vient dans la phrase du dessous. Titre Google : mot-clé au début, marque à la fin, 60 caractères au plus.
 - Page de service : ajouter `"type": "service"` dans `seo.json` pour exiger le balisage Service.
-- Une note sous 3/5 ou une image sans texte alternatif bloque désormais.
+- Couleurs : une nuance `-t` pour les petits textes et `-b` sous le texte blanc quand la couleur de marque ne suffit pas.
 
 ## Agents prévus
 - **Audit** (fait) : à chaque build.

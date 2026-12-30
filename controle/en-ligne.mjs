@@ -1,7 +1,7 @@
-// Contrôle du site une fois publié. Usage : node scripts/controle-en-ligne.mjs [https://site.fr]
+// Contrôle du site une fois publié. Usage : node controle/en-ligne.mjs [https://site.fr]
 // Vérifie ce qui n'existe qu'en ligne : https, domaine unique, redirections, robots des IA, liens externes, mails, vitesse.
 import fs from 'node:fs'; import { chromium } from 'playwright-core';
-const conf = JSON.parse(fs.readFileSync('src/data/controle.json', 'utf8'));
+const conf = JSON.parse(fs.readFileSync('controle/reglages.json', 'utf8'));
 const site = (process.argv[2] || conf.site).replace(/\/$/, ''); const hote = new URL(site).hostname;
 const errs = [], warns = [], infos = [];
 const NAVIG = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36';

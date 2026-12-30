@@ -33,8 +33,8 @@
   },
   "product": {
     "who": "Artisans · entreprises du bâtiment",
-    "title": "Le logiciel de devis des artisans. Redeviens artisan, on s'occupe du reste.",
-    "sub": "Le logiciel des artisans du bâtiment : le devis dicté sur le chantier, les commandes contrôlées, les factures envoyées, les impayés relancés. Sans soirée au bureau.",
+    "title": "Kōv, le logiciel de devis des artisans.",
+    "sub": "Redeviens artisan, on s'occupe du reste. Le logiciel des artisans du bâtiment : le devis dicté sur le chantier, les commandes contrôlées, les factures envoyées, les impayés relancés. Sans soirée au bureau.",
     "status": "En développement",
     "color": "var(--kov)",
     "featsTitle": "Un logiciel de devis et de facturation pour l'artisan, du rendez-vous au paiement.",

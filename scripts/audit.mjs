@@ -1,10 +1,8 @@
 // Audit SEO / GEO + étude de pertinence. Usage : node scripts/audit.mjs dist
 // Sortie : rapport console, page dist/audit/index.html (noindex), code 1 si erreur bloquante.
 import fs from 'node:fs'; import path from 'node:path';
-import { regles } from './regles.mjs';
 const dir = process.argv[2] || 'dist';
 const seo = JSON.parse(fs.readFileSync('src/data/seo.json', 'utf8'));
-const conf = JSON.parse(fs.readFileSync('src/data/controle.json', 'utf8'));
 // parcourt les sous-dossiers : le build de production sort /kov/index.html, l'aperçu sort kov.html
 const walk = (d, base = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => {
   const rel = base ? base + '/' + e.name : e.name;
@@ -98,8 +96,6 @@ for (const f of files) {
   if (!legal && p !== '404' && sitemap && !sitemap.includes(`/${p === 'index' ? '' : p + '/'}<`)) errs.push(`${p}: absente du sitemap`);
   if (!legal && p !== '404' && p !== 'index' && llms && !llms.includes(`/${p}/`)) warns.push(`${p}: absente de llms.txt`);
 }
-// règles ajoutées : voir scripts/regles.mjs et src/data/controle.json
-const plus = regles(dir, pages, seo, conf); errs.push(...plus.errs); warns.push(...plus.warns);
 // console
 console.log(`\nAudit SEO/GEO — ${pages.length} pages\n`);
 console.table(pages.map(({ page, title, desc, h1s, lds, words, faqN, kw, ownN }) => ({ page, titre: title.length, desc: desc.length, h1: h1s.length, 'JSON-LD': lds.join('+'), mots: words, propres: ownN, FAQ: faqN, requête: kw ? `${kw.score}/5` : '—' })));

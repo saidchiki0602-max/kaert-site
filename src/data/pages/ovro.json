@@ -33,8 +33,8 @@
   },
   "product": {
     "who": "Maîtres d'œuvre · architectes",
-    "title": "Le logiciel des maîtres d'œuvre. Dictez votre compte rendu, l'agent rédige, tout le monde reçoit.",
-    "sub": "Le logiciel des maîtres d'œuvre : le CR de visite en 5 minutes, les entreprises relancées, les assurances contrôlées, et un client qui n'a plus besoin d'appeler.",
+    "title": "Ōvro, le logiciel des maîtres d'œuvre.",
+    "sub": "Dictez votre compte rendu, l'agent rédige, tout le monde reçoit. Le logiciel des maîtres d'œuvre : le CR de visite en 5 minutes, les entreprises relancées, les assurances contrôlées, et un client qui n'a plus besoin d'appeler.",
     "status": "Démo disponible",
     "color": "var(--moe)",
     "featsTitle": "Un logiciel de maître d'œuvre pour l'après-permis : chantier, entreprises, client.",

@@ -29,8 +29,12 @@ jobs:
         run: node scripts/audit.mjs dist
         env:
           PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
+      - name: Contrôle des fichiers (82 critères)
+        run: node controle/fichiers.mjs dist
+        env:
+          PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
       - name: Contrôle à l'écran (téléphone, tablette, ordinateur)
-        run: node scripts/controle-ecran.mjs dist
+        run: node controle/ecran.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -64,4 +68,4 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Contrôle du site publié
-        run: sleep 60 && node scripts/controle-en-ligne.mjs
+        run: sleep 60 && node controle/en-ligne.mjs
